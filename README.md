@@ -1,6 +1,6 @@
 # ZC-328 Billboard Test & ADB Controller
 
-![Billboard Demo](assets/billboard_demo.jpg)
+![Billboard Demo](https://92moose.fm/construction-sign-hacked-maine/)
 
 A lightweight Python diagnostic and deployment tool built with [`adbutils`](https://github.com) to connect wirelessly to **ZC-328** Android digital signage boards over TCP/IP, verify hardware models, and deploy web content.
 
@@ -53,14 +53,13 @@ When prompted, enter the target billboard's IP address (with or without a port):
 ```text
 ================================================================================
   ____  _ _ _ _                         _   _____         _   
-
  | __ )(_) | | |__   ___   __ _ _ __ __| | |_   _|__  ___| |_ 
  |  _ \| | | | '_ \ / _ \ / _` | '__/ _` |   | |/ _ \/ __| __|
  | |_) | | | | |_) | (_) | (_| | | | (_| |   | |  __/\__ \ |_ 
  |____/|_|_|_|_.__/ \___/ \__,_|_|  \__,_|   |_|\___||___/\__|
                                                               
-  [+] TARGET MODEL : ZC-328           [+] DEFAULT PORT : 5555
-  [+] PROTOCOL     : ADB / TCP-IP     [+] MODE         : DIAGNOSTIC & DEPLOY
+  [+] TARGET MODEL : ZC-328     [+] DEFAULT PORT : 5555
+  [+] PROTOCOL     : TCP-IP     [+] Coder        : Mike (Nasa Cyber Hackers)
 ================================================================================
 
 Enter Billboard IP: 192.168.1.50
