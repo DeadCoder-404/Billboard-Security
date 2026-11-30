@@ -1,8 +1,8 @@
-# ZC-328 Billboard Test & ADB Controller
+# ZC-328 Billboard
 
 ![Image Description](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxwomKwKraB1BRPC-2yKrsUIFvZOCsNWQSjWUGrdaYyw&s=10)
 
-A lightweight Python diagnostic and deployment tool built with [`adbutils`](https://github.com) to connect wirelessly to **ZC-328** Android digital signage boards over TCP/IP, verify hardware models, and deploy web content.
+A lightweight Python diagnostic and deployment tool built with [`adbutils`](https://github.com/DeadCoder-404/Billboard-Security.git) to connect wirelessly to **ZC-328** Android digital signage boards over TCP/IP, verify hardware models, and deploy web content.
 
 > **Disclaimer:** This tool is intended strictly for authorized testing, diagnostics, and administration of digital signage hardware that you own or have explicit permission to manage.
 
@@ -29,8 +29,8 @@ A lightweight Python diagnostic and deployment tool built with [`adbutils`](http
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
-   cd zc328-billboard-test
+   git clone https://github.com/DeadCoder-404/Billboard-Security.git
+   cd Billboard-Security
    ```
 
 2. **Install the required Python dependency:**
