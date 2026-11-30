@@ -58,8 +58,8 @@ When prompted, enter the target billboard's IP address (with or without a port):
  | |_) | | | | |_) | (_) | (_| | | | (_| |   | |  __/\__ \ |_ 
  |____/|_|_|_|_.__/ \___/ \__,_|_|  \__,_|   |_|\___||___/\__|
                                                               
-  [+] TARGET MODEL : ZC-328     [+] DEFAULT PORT : 5555
-  [+] PROTOCOL     : TCP-IP     [+] Coder        : Mike (Nasa Cyber Hackers)
+  [+] TARGET MODEL : ZC-328 MatherBord    [+] DEFAULT PORT : 5555
+  [+] PROTOCOL     : TCP-IP               [+] Coder        : Mike (Nasa Cyber Hackers)
 ================================================================================
 
 Enter Billboard IP: 192.168.1.50
