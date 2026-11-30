@@ -1,6 +1,6 @@
 # ZC-328 Billboard Test & ADB Controller
 
-![Billboard Demo](https://92moose.fm/construction-sign-hacked-maine/)
+![Image Description](https://92moose.fm/construction-sign-hacked-maine/)
 
 A lightweight Python diagnostic and deployment tool built with [`adbutils`](https://github.com) to connect wirelessly to **ZC-328** Android digital signage boards over TCP/IP, verify hardware models, and deploy web content.
 
