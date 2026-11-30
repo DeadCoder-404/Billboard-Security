@@ -67,7 +67,7 @@ Connecting to 192.168.1.50:5555...
 Detected model: ZC-328
 Device is a Billboard!
 Opening the website!
-Website is opened!
+Billboard  is Hacked!
 ```
 
 ---
